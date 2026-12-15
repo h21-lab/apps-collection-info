@@ -13,7 +13,7 @@ Get Access: contact@h21lab.com
 | [json2pcap](https://github.com/h21-lab/json2pcap) | Reconstruct and modify PCAPs from tshark JSON output with masking and anonymization | GPL-2.0 |
 | [logs-analyzer](https://github.com/h21-lab/logs-analyzer) | Browser-based log analysis with DuckDB WASM, SQL queries, and ML anomaly detection | PolyForm Shield 1.0.0 |
 | [pcap-anonymizer](https://github.com/h21-lab/pcap-anonymizer) | Browser-based PCAP anonymization with SHAKE256 hashing and field masking | GPL-2.0 |
-| [pcap-editor](https://github.com/h21-lab/pcap-editor) | Browser-based PCAP packet editor with Wireshark dissection and Python/Scapy encoding | GPL-2.0 |
+| [pcap-editor](https://github.com/h21-lab/pcap-editor) | Browser-based PCAP packet editor: Wireshark dissection, and packets edited by field through Python scripts (Scapy, pycrate) with 300+ protocol templates. Runs in the browser only | Proprietary (application); GPL-2.0 (dissection and engine services) |
 | [pcap-visualizer](https://github.com/h21-lab/pcap-visualizer) | Browser-based PCAP visualization with traffic charts, protocol dissection, and filtering | GPL-2.0 |
 | [pdf-editor](https://github.com/h21-lab/pdf-editor) | Browser-based PDF editor with OCR, text editing, and export | PolyForm Shield 1.0.0 |
 | [SigFW](https://github.com/h21-lab/SigFW) | SigFW is a signaling firewall for mobile telecom networks | Proprietary
