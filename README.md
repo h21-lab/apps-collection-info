@@ -9,10 +9,10 @@ Get Access: contact@h21lab.com
 | Project | Description | License |
 |---------|-------------|---------|
 | [earth-viewer-web](https://github.com/h21-lab/earth-viewer-web) | Interactive 3D Earth viewer with satellite imagery and GFS weather forecasts | PolyForm Shield 1.0.0 |
-| [file-analyzer](https://github.com/h21-lab/file-analyzer) | Client-side file analyzer with WebGPU visualization, ML-powered analysis, and forensic tools | PolyForm Shield 1.0.0 |
+| [file-analyzer](https://github.com/h21-lab/file-analyzer) | Client-side file analyzer with WebGPU visualization, ML-powered analysis, and forensic tools: a report of indicators and sensitive data, also inside archives and office files. Runs in the browser only | PolyForm Shield 1.0.0 |
 | [json2pcap](https://github.com/h21-lab/json2pcap) | Reconstruct and modify PCAPs from tshark JSON output with masking and anonymization | GPL-2.0 |
 | [logs-analyzer](https://github.com/h21-lab/logs-analyzer) | Browser-based log analysis with DuckDB WASM, SQL queries, and ML anomaly detection | PolyForm Shield 1.0.0 |
-| [pcap-anonymizer](https://github.com/h21-lab/pcap-anonymizer) | Browser-based PCAP anonymization with SHAKE256 hashing and field masking | GPL-2.0 |
+| [pcap-anonymizer](https://github.com/h21-lab/pcap-anonymizer) | Browser-based PCAP anonymization: SHAKE256 hashing or masking of chosen fields, the same value replaced wherever it occurs in the capture, pcap and pcapng. Runs in the browser only | Proprietary (application); GPL-2.0 (dissection service) |
 | [pcap-editor](https://github.com/h21-lab/pcap-editor) | Browser-based PCAP packet editor: Wireshark dissection, and packets edited by field through Python scripts (Scapy, pycrate) with 300+ protocol templates. Runs in the browser only | Proprietary (application); GPL-2.0 (dissection and engine services) |
 | [pcap-visualizer](https://github.com/h21-lab/pcap-visualizer) | Browser-based PCAP visualization with traffic charts, protocol dissection, and filtering | GPL-2.0 |
 | [pdf-editor](https://github.com/h21-lab/pdf-editor) | Browser-based PDF editor with OCR, text editing, and export | PolyForm Shield 1.0.0 |
