@@ -14,7 +14,7 @@ Get Access: contact@h21lab.com
 | [logs-analyzer](https://github.com/h21-lab/logs-analyzer) | Browser-based log analysis with DuckDB WASM, SQL queries, and ML anomaly detection | PolyForm Shield 1.0.0 |
 | [pcap-anonymizer](https://github.com/h21-lab/pcap-anonymizer) | Browser-based PCAP anonymization: SHAKE256 hashing or masking of chosen fields, the same value replaced wherever it occurs in the capture, pcap and pcapng. Runs in the browser only | Proprietary (application); GPL-2.0 (dissection service) |
 | [pcap-editor](https://github.com/h21-lab/pcap-editor) | Browser-based PCAP packet editor: Wireshark dissection, and packets edited by field through Python scripts (Scapy, pycrate) with 300+ protocol templates. Runs in the browser only | Proprietary (application); GPL-2.0 (dissection and engine services) |
-| [pcap-visualizer](https://github.com/h21-lab/pcap-visualizer) | Browser-based PCAP visualization with traffic charts, protocol dissection, and filtering | GPL-2.0 |
+| [pcap-visualizer](https://github.com/h21-lab/pcap-visualizer) | Browser-based PCAP visualization with traffic charts, protocol dissection, and filtering | Proprietary (application); GPL-2.0 (dissection service) |
 | [pdf-editor](https://github.com/h21-lab/pdf-editor) | Browser-based PDF editor with OCR, text editing, and export | PolyForm Shield 1.0.0 |
 | [SigFW](https://github.com/h21-lab/SigFW) | SigFW is a signaling firewall for mobile telecom networks | Proprietary
 | [tshark-opensearch](https://github.com/h21-lab/tshark-opensearch) | Packet analysis with OpenSearch — converts tshark ndjson output into indexed, searchable data | Apache-2.0, AGPL-3.0 (simple-NIDS) |
