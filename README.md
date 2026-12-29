@@ -8,6 +8,7 @@ Get Access: contact@h21lab.com
 
 | Project | Description | License |
 |---------|-------------|---------|
+| [code-binary-analyzer](https://github.com/h21-lab/code-binary-analyzer) | Shows possible security weaknesses in scripts, programs and packages. A first look, no security audit. Runs in the browser only | Proprietary |
 | [earth-viewer-web](https://github.com/h21-lab/earth-viewer-web) | Interactive 3D Earth viewer with satellite imagery and GFS weather forecasts | PolyForm Shield 1.0.0 |
 | [file-analyzer](https://github.com/h21-lab/file-analyzer) | Client-side file analyzer with WebGPU visualization, ML-powered analysis, and forensic tools: a report of indicators and sensitive data, also inside archives and office files. Runs in the browser only | PolyForm Shield 1.0.0 |
 | [json2pcap](https://github.com/h21-lab/json2pcap) | Reconstruct and modify PCAPs from tshark JSON output with masking and anonymization | GPL-2.0 |
